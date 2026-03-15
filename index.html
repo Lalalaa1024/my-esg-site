@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <title>翠綠選股 | ESG 永續投資週報</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500&display=swap');
+        body { font-family: 'Noto Sans TC', sans-serif; background-color: #F9F9F7; color: #333; }
+        .glass-card { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); }
+        svg { transform: rotate(-90deg); }
+        /* Markdown 樣式微調 */
+        #report-content h1 { font-size: 1.8rem; color: #2D5A27; margin-bottom: 1.5rem; font-weight: 400; }
+        #report-content h3 { font-size: 1.1rem; color: #444; margin-top: 2rem; border-bottom: 1px solid #eee; display: inline-block; }
+        #report-content blockquote { font-style: italic; border-left: 2px solid #2D5A27; padding-left: 1rem; color: #666; margin: 2rem 0; }
+    </style>
+</head>
+<body class="leading-relaxed">
+
+    <nav class="p-8 flex justify-between items-center max-w-6xl mx-auto">
+        <div class="text-2xl font-light tracking-[0.2em] text-[#2D5A27]">翠綠選股.</div>
+        <div class="text-xs tracking-widest text-gray-400 uppercase">2026 永續投資指南</div>
+    </nav>
+
+    <header class="max-w-4xl mx-auto py-20 text-center px-6">
+        <h1 class="text-4xl md:text-5xl font-light leading-snug tracking-tight">
+            讓每一分投資，<br><span class="text-[#2D5A27] border-b border-[#2D5A27]/30">都成為改變世界的力量</span>
+        </h1>
+        <p class="mt-8 text-gray-400 font-light text-lg max-w-xl mx-auto">
+            透過 AI Agent 自動化篩選 ESG 指標企業，為您提供最純粹、具備永續價值的投資參考。
+        </p>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-3 gap-12 items-start">
+        
+        <div class="lg:col-span-1 space-y-8">
+            <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm">
+                <h2 class="text-sm tracking-widest text-gray-400 mb-8 uppercase text-center">焦點標的：台積電 (2330)</h2>
+                
+                <div class="flex flex-col items-center space-y-10">
+                    <div class="relative w-32 h-32">
+                        <svg viewBox="0 0 36 36" class="w-full h-full">
+                            <path class="text-gray-100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path id="e-path" class="text-[#2D5A27]" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                        <div class="absolute inset-0 flex flex-col justify-center items-center">
+                            <span class="text-3xl font-light">85</span>
+                            <span class="text-[10px] text-gray-400">ENV</span>
+                        </div>
+                    </div>
+
+                    <div class="relative w-32 h-32">
+                        <svg viewBox="0 0 36 36" class="w-full h-full">
+                            <path class="text-gray-100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                            <path id="s-path" class="text-[#2D5A27]/60" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                        <div class="absolute inset-0 flex flex-col justify-center items-center">
+                            <span class="text-3xl font-light">78</span>
+                            <span class="text-[10px] text-gray-400">SOC</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="lg:col-span-2 bg-white p-10 md:p-16 rounded-2xl border border-gray-100 shadow-sm min-h-[600px]">
+            <article id="report-content" class="font-light text-gray-600">
+                正在同步最新永續數據...
+            </article>
+        </div>
+    </main>
+
+    <footer class="py-20 text-center text-xs text-gray-300 tracking-widest">
+        &copy; 2026 翠綠選股 - AI AGENT AUTOMATION
+    </footer>
+
+    <script>
+        // 1. 動態填充週報內容 (模擬從 Python 生成的數據)
+        const weeklyMarkdown = `
+# 🍵 本週永續投資觀察
+**2026.03.15 更新**
+
+這是一個動盪與轉型並存的時代。當市場開始重新審視企業的「生存質量」而非單純的「獲利速度」時，ESG 指標便成了最溫柔的篩選器。
+
+### 本週焦點：半導體產業的綠色轉型
+我們觀察到 **台積電 (2330)** 在再生能源採購上的進度超乎預期，這不僅降低了其長期營運風險，更在全球綠色供應鏈中確立了不可替代的地位。
+
+> 「真正的永續，是讓企業像森林一樣，在循環中尋求成長。」
+
+### 數據簡評
+本週監測之標的平均 ESG 分數為 **84.5**，顯示指標企業在公司治理維度依然維持高水準表現。
+        `;
+
+        // 渲染 Markdown
+        document.getElementById('report-content').innerHTML = marked.parse(weeklyMarkdown);
+
+        // 2. 啟動儀表板動畫
+        setTimeout(() => {
+            document.getElementById('e-path').style.strokeDasharray = "85, 100";
+            document.getElementById('s-path').style.strokeDasharray = "78, 100";
+        }, 500);
+    </script>
+</body>
+</html>
